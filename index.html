@@ -4,37 +4,22 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Calculadora Simples</title>
+    <title>Lista de Tarefas</title>
     <link rel="stylesheet" href="styles.css">
 </head>
 
 <body>
-    <div class="calculadora">
-        <h2>Calculadora</h2>
-        <input type="text" id="tela" readonly>
+    <div class="container">
+        <h1>📋 Minha Lista de Tarefas</h1>
 
-        <div class="botoes">
-            <button onclick="limpar()">C</button>
-            <button onclick="adicionar('7')">7</button>
-            <button onclick="adicionar('8')">8</button>
-            <button onclick="adicionar('9')">9</button>
-            <button onclick="adicionar('/')">/</button>
-
-            <button onclick="adicionar('4')">4</button>
-            <button onclick="adicionar('5')">5</button>
-            <button onclick="adicionar('6')">6</button>
-            <button onclick="adicionar('*')">×</button>
-
-            <button onclick="adicionar('1')">1</button>
-            <button onclick="adicionar('2')">2</button>
-            <button onclick="adicionar('3')">3</button>
-            <button onclick="adicionar('-')">-</button>
-
-            <button onclick="adicionar('0')">0</button>
-            <button onclick="adicionar('.')">.</button>
-            <button onclick="calcular()">=</button>
-            <button onclick="adicionar('+')">+</button>
+        <div class="entrada">
+            <input type="text" id="novaTarefa" placeholder="Digite uma nova tarefa...">
+            <button onclick="adicionarTarefa()">Adicionar</button>
         </div>
+
+        <ul id="listaTarefas">
+            <!-- As tarefas vão aparecer aqui automaticamente -->
+        </ul>
     </div>
 
     <script src="script.js"></script>
